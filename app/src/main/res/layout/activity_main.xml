@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/txtBeratBadanXML"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Isikan berat badan (kg)"
+        android:inputType="number"
+        android:autofillHints="" tools:targetApi="o" />
+
+    <EditText
+        android:id="@+id/txtTinggiBadanXML"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Isikan tinggi badan (cm)"
+        android:inputType="number|numberDecimal"
+        android:autofillHints="" tools:targetApi="o" />
+
+    <Button
+        android:id="@+id/btnCekBMIXML"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CEK BMI" />
+
+    <TextView
+        android:id="@+id/txtStatusBadanXML"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status Badan"
+        android:textAlignment="center"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnClearXML"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear" />
+
+</LinearLayout>
